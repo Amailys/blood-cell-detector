@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+.git
+.gitignore
+.venv/
+venv/
+myenv/
+.idea/
+.vscode/
+models/
+*.pt
+datasets/
+results/
+data/
+.DS_Store

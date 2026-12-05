@@ -1,0 +1,9 @@
+train: data/images/train
+val: data/images/val
+test: data/images/test
+
+nc: 9
+names: [
+    'RBC', 'Eosinophil', 'Basophil', 'Monocyte', 'Lymphocyte',
+    'Parasitized RBC', 'Azurophil', 'Thrombocyte', 'Heterophil'
+]
